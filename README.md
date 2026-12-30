@@ -206,4 +206,4 @@ The project must not be used to process real financial transactions or sensitive
 
 **Project Category:** Cybersecurity | Financial Fraud Detection | Machine Learning
 
-**Developed as part of the Bachelor of Computer Application academic project, 2025–2026.**3112
+**Developed as part of the Bachelor of Computer Application academic project, 2025–2026.**
