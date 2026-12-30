@@ -19,6 +19,10 @@ The platform combines rule-based transaction monitoring with a **Random Forest c
 
 The project follows a hybrid approach that combines predefined security rules with machine learning-based fraud prediction, providing transaction risk classifications and explanatory feedback.
 
+![Dashboard](screenshots/4.png)
+![Awareness Page](screenshots/7.png)
+![Fraud Detection Module](screenshots/11.png)
+
 ## Objectives
 
 - Develop a beginner-friendly rural banking cybersecurity awareness platform.
