@@ -1,1 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — CyberSafe - Rural Banking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
 
+<div class="page-wrapper">
+
+  <!-- Brand -->
+  <div class="brand-header">
+    <div class="brand-icon">
+      <!-- Bank / Shield SVG -->
+      <svg viewBox="0 0 24 24" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+        <path d="M12 1L3 5v3h18V5L12 1zm-7 8v8H3v2h18v-2h-2V9H5zm2
+                 0h2v8H7V9zm4 0h2v8h-2V9zm4 0h2v8h-2V9z"/>
+      </svg>
+    </div>
+    <div class="brand-name">CyberSafe</div>
+    <div class="brand-tagline">Rural Banking</div>
+  </div>
+
+  <!-- Card -->
+  <div class="card">
+    <h1 class="card-title">Welcome Back 👋</h1>
+    <p class="card-subtitle">Login to access your secure account</p>
+
+    <!-- Alert -->
+    <div class="alert" id="login_alert" role="alert">
+      <span class="alert-icon">⚠</span>
+      <span class="alert-text"></span>
+    </div>
+
+    <!-- Form -->
+    <form id="login_form" novalidate>
+
+      <div class="form-group">
+        <label for="email">📧 Email Address</label>
+        <input type="email" id="email" name="email"
+               placeholder="yourname@example.com"
+               autocomplete="email" />
+        <span class="field-error" id="email_error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="password">🔒 Password</label>
+        <input type="password" id="password" name="password"
+               placeholder="Enter your password"
+               autocomplete="current-password" />
+        <span class="field-error" id="password_error"></span>
+      </div>
+
+      <div class="btn-group">
+        <button type="submit" class="btn btn-primary" id="login_btn">
+          🔐 Login Securely
+        </button>
+        <a href="signup.html" class="btn btn-secondary">
+          📝 Create New Account
+        </a>
+      </div>
+
+    </form>
+
+    <!-- Security note -->
+    <div class="security-badge">
+      <svg viewBox="0 0 24 24" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+        <path d="M12 2L4 5v6c0 5.25 3.5 10.15 8 11.35C16.5 21.15
+                 20 16.25 20 11V5L12 2z"/>
+      </svg>
+      256-bit Encrypted • Secure Session
+    </div>
+
+  </div><!-- /.card -->
+
+</div><!-- /.page-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>

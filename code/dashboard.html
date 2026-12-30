@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard —CyberSafe - Rural Banking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="dashboard-wrapper">
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="topbar-icon">
+        <svg viewBox="0 0 24 24" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+          <path d="M12 1L3 5v3h18V5L12 1zm-7 8v8H3v2h18v-2h-2V9H5zm2
+                   0h2v8H7V9zm4 0h2v8h-2V9zm4 0h2v8h-2V9z"/>
+        </svg>
+      </div>
+      Rural Banking
+    </div>
+    <div class="topbar-user">
+      <strong id="topbar_name">User</strong>
+      Secure Account
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="dash-content">
+
+    <!-- Balance Card -->
+    <div class="balance-card">
+      <div class="balance-label">💰 Available Balance</div>
+      <div class="balance-amount" id="balance_display">₹0</div>
+      <div class="balance-sub">Welcome, <strong id="welcome_name">User</strong>! Your account is secure.</div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="section-title">Quick Actions</div>
+    <div class="nav-grid">
+
+      <a href="transaction.html" class="nav-card">
+        <div class="nav-card-icon icon-blue">💸</div>
+        <div class="nav-card-label">Send Money</div>
+      </a>
+
+      <a href="fraud.html" class="nav-card danger-card">
+        <div class="nav-card-icon icon-red">🚨</div>
+        <div class="nav-card-label">Fraud Alerts</div>
+      </a>
+
+      <a href="index1.html" class="nav-card">
+        <div class="nav-card-icon icon-green">📜</div>
+        <div class="nav-card-label">Awareness Section</div>
+      </a>
+
+      <div class="nav-card danger-card" id="logout_btn" style="cursor:pointer;">
+        <div class="nav-card-icon icon-orange">🚪</div>
+        <div class="nav-card-label">Logout</div>
+      </div>
+
+    </div>
+
+    <!-- Recent Transactions -->
+    <div class="section-title">Recent Transactions</div>
+    <div id="recent_tx" class="tx-list">
+      <p class="tx-empty">Loading transactions…</p>
+    </div>
+
+  </main>
+
+</div><!-- /.dashboard-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OTP Verification — CyberSafe - Rural Banking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="page-wrapper">
+
+  <!-- Brand -->
+  <div class="brand-header">
+    <div class="brand-icon">
+      <svg viewBox="0 0 24 24" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+        <path d="M12 2L4 5v6c0 5.25 3.5 10.15 8 11.35C16.5 21.15
+                 20 16.25 20 11V5L12 2z"/>
+      </svg>
+    </div>
+    <div class="brand-name">Verification</div>
+    <div class="brand-tagline">Two-step security check</div>
+  </div>
+
+  <!-- Card -->
+  <div class="card">
+    <h1 class="card-title">OTP Verification 📲</h1>
+    <p class="card-subtitle">
+      Enter the 6-digit code shown in your browser console
+      (simulating SMS delivery)
+    </p>
+
+    <!-- Alert -->
+    <div class="alert" id="otp_alert" role="alert">
+      <span class="alert-icon">ℹ</span>
+      <span class="alert-text"></span>
+    </div>
+
+    <!-- OTP Inputs -->
+    <div class="otp-wrapper" role="group" aria-label="Enter OTP digits">
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 1" />
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 2" />
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 3" />
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 4" />
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 5" />
+      <input class="otp-digit" type="tel" maxlength="1"
+             inputmode="numeric" pattern="[0-9]*" aria-label="Digit 6" />
+    </div>
+
+    <!-- Timer -->
+    <div class="otp-timer">
+      ⏱ OTP expires in <span class="timer-count" id="timer_count">30s</span>
+    </div>
+
+    <!-- Actions -->
+    <div class="btn-group">
+      <button class="btn btn-primary" id="verify_btn">
+        ✅ Verify OTP
+      </button>
+      <button class="btn btn-secondary" id="resend_btn" disabled>
+        🔄 Resend OTP
+      </button>
+    </div>
+
+    <!-- Console hint -->
+    <div class="alert alert-info visible mt-16" style="font-size:0.82rem;">
+      <span class="alert-icon">💡</span>
+      <span>Open browser DevTools → Console (F12) to see the OTP code.</span>
+    </div>
+
+  </div><!-- /.card -->
+
+</div><!-- /.page-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>

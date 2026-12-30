@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Send Money — CyberSafe - Rural Banking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="tx-page-wrap">
+
+  <!-- Header -->
+  <header class="page-header">
+    <button class="back-btn" onclick="history.back()" aria-label="Go back">&#8592;</button>
+    <div class="page-header-title">💸 Send Money</div>
+  </header>
+
+  <div class="tx-form-wrap">
+
+    <!-- Alert -->
+    <div class="alert" id="tx_alert" role="alert">
+      <span class="alert-icon">⚠</span>
+      <span class="alert-text"></span>
+    </div>
+
+    <!-- Fraud Notice -->
+    <div class="alert alert-warning visible" style="font-size:0.82rem;margin-bottom:18px;">
+      <span class="alert-icon">🛡</span>
+      <span>
+        Fraud alert: Transactions above ₹10,000 or more than 3 in 1 minute
+        will be flagged for review.
+      </span>
+    </div>
+
+    <!-- Form -->
+    <div class="card" style="max-width:100%;margin-bottom:0;">
+
+      <form id="tx_form" novalidate>
+
+        <div class="form-group">
+          <label for="sender">👤 Sender</label>
+          <input type="text" id="sender" disabled />
+          <span class="input-hint">This is your account</span>
+        </div>
+
+        <div class="form-group">
+          <label for="receiver">📬 Receiver Name / Account No.</label>
+          <input type="text" id="receiver"
+                 placeholder="E.g. Suresh Kumar or 12345678" />
+          <span class="field-error" id="receiver_error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="amount">💰 Amount (₹)</label>
+          <input type="number" id="amount"
+                 placeholder="Enter amount (e.g. 500)"
+                 min="1" max="100000" step="1" />
+          <span class="field-error" id="amount_error"></span>
+          <span class="input-hint">Limit: ₹1,00,000 per transaction</span>
+        </div>
+
+        <!-- Summary -->
+        <div class="summary-box">
+          <div class="summary-row">
+            <span>Amount to Send</span>
+            <span id="amount_preview">—</span>
+          </div>
+          <hr class="summary-divider" />
+          <div class="summary-row">
+            <span>Transaction Fee</span>
+            <span>₹0 (Free)</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          ✅ Send Money Now
+        </button>
+
+      </form>
+
+    </div>
+
+    <div class="security-badge mt-16">
+      <svg viewBox="0 0 24 24" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+        <path d="M12 2L4 5v6c0 5.25 3.5 10.15 8 11.35C16.5 21.15
+                 20 16.25 20 11V5L12 2z"/>
+      </svg>
+      All transactions are monitored for fraud
+    </div>
+
+  </div><!-- /.tx-form-wrap -->
+
+</div><!-- /.tx-page-wrap -->
+
+<script src="script.js"></script>
+</body>
+</html>
